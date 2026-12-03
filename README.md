@@ -1,142 +1,178 @@
-![Header](https://capsule-render.vercel.app/api?type=venom&height=220&text=SHAAN%20ABRAHAM&fontSize=50&color=0:00E5FF,100:9B59FF&fontColor=ffffff&animation=fadeIn&desc=CYBERSECURITY%20%7C%20SECURITY%20RESEARCH%20%7C%20AUTOMATION&descSize=15)
+<div align="center">
 
-# 👋 Hello! I'm Shaan Abraham
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:050505,50:003B46,100:00FF9C&text=SHAAN%20ABRAHAM&fontColor=00FF9C&fontSize=55&fontAlignY=45&desc=CYBERSECURITY%20%7C%20BUG%20BOUNTY%20%7C%20SECURITY%20RESEARCH&descSize=13&descAlignY=65&animation=fadeIn"/>
 
-### 🛡️ Cybersecurity Researcher | Security Tool Developer
+### `> THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.`
 
-![Followers](https://img.shields.io/github/followers/shaan-david?style=for-the-badge&logo=github&color=00E5FF)
-![Stars](https://img.shields.io/github/stars/shaan-david?style=for-the-badge&logo=github&color=9B59FF)
-![Profile Views](https://komarev.com/ghpvc/?username=shaan-david&style=for-the-badge&color=FF4D9D)
+![Profile Views](https://komarev.com/ghpvc/?username=shaan-david&style=flat-square&color=00ff9c)
+![GitHub followers](https://img.shields.io/github/followers/shaan-david?style=flat-square&color=00ff9c)
+![GitHub Stars](https://img.shields.io/github/stars/shaan-david?style=flat-square&color=00ff9c)
 
----
-
-## 👨‍💻 ABOUT ME
-
-🎓 **M.Sc CyberSecurity – RACE REVA**
-
-📍 **Bangalore, India**
-
-I'm passionate about cybersecurity, penetration testing, vulnerability research and developing security automation tools.
-
-My primary interests include:
-
-- 🔍 Web Application Security
-- 🌐 API Security Testing
-- 🐞 Bug Bounty Hunting
-- 🛡️ Vulnerability Research
-- 🌍 DNS & Network Reconnaissance
-- ⚙️ Security Automation
-- 📱 Android Application Security
-- 🔬 Security Tool Development
-
-My goal is to build practical tools that make cybersecurity testing more efficient and accessible.
+</div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+<table>
+<tr>
+<td width="65%">
 
-### 🔍 01. Advanced Subdomain Enumeration & WAF Detection Tool
+## 👨‍💻 WHOAMI
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Security](https://img.shields.io/badge/Cybersecurity-00E5FF?style=flat-square)
+```bash
+$ whoami
 
-An advanced cybersecurity reconnaissance tool for automated subdomain enumeration, DNS reconnaissance, live host discovery, open port scanning and Web Application Firewall detection.
+Shaan Abraham
 
-**Features:**
-- Subdomain discovery
-- DNS enumeration
-- Live host detection
-- Port scanning
-- WAF detection
-- Reconnaissance automation
+$ cat about.txt
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/shaan-david/Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool)
+Cybersecurity Researcher
+Bug Bounty Hunter
+Penetration Tester
+Security Tool Developer
 
----
+$ cat education.txt
 
-### 📱 02. QR-Pentesting
+M.Sc. Cybersecurity
+RACE REVA
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+$ cat location.txt
 
-A project focused on QR-code-related penetration testing and security research.
+Bangalore, India
+```
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-9B59FF?style=for-the-badge&logo=github)](https://github.com/shaan-david/QR-Pentesting)
+I'm passionate about application security, vulnerability research, penetration testing, and building tools that make security testing smarter and more efficient.
 
----
+</td>
+<td width="35%" align="center">
 
-### 🌐 03. Web Scanning
+<img src="https://github.com/shaan-david.png" width="180" style="border-radius:50%"/>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+### SHAAN ABRAHAM
 
-A TypeScript-based web scanning project.
+`SECURITY RESEARCHER`
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-FF4D9D?style=for-the-badge&logo=github)](https://github.com/shaan-david/web-scanning)
+**STATUS:** ONLINE 🟢
+
+**FOCUS:** WEB & API SECURITY
+
+**MODE:** RECON / RESEARCH
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## ⚡ TECHNICAL ARSENAL
 
-### Programming Languages
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| Programming | Python, JavaScript, Bash |
+| Web Security | XSS, SQLi, SSRF, IDOR, CSRF |
+| Security Testing | Burp Suite, OWASP ZAP, Nuclei |
+| Reconnaissance | Subfinder, Amass, Nmap, HTTPX |
+| Mobile Security | Frida, JADX, APK Analysis |
+| Operating Systems | Linux, Ubuntu, Kali Linux |
+| API Security | REST API Testing, Authentication Testing |
 
-### Operating Systems & Development
+</div>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+---
 
-### Cybersecurity Toolkit
+## 🛠️ FEATURED PROJECTS
 
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
-![Frida](https://img.shields.io/badge/Frida-00AEEF?style=for-the-badge)
-![Nuclei](https://img.shields.io/badge/Nuclei-6C42A6?style=for-the-badge)
-![Subfinder](https://img.shields.io/badge/Subfinder-00A86B?style=for-the-badge)
-![Amass](https://img.shields.io/badge/Amass-333333?style=for-the-badge)
-![WhatWeb](https://img.shields.io/badge/WhatWeb-FF4D9D?style=for-the-badge)
+<table>
+<tr>
+<td width="50%">
+
+### 🛡️ WAFRecon
+
+Advanced subdomain enumeration, DNS reconnaissance, live host discovery and WAF detection.
+
+`PYTHON` `RECON` `WAF`
+
+</td>
+<td width="50%">
+
+### 🔍 AI Security Testing Framework
+
+AI-powered web and API security testing framework for automated vulnerability discovery and analysis.
+
+`PYTHON` `AI` `WEB SECURITY`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ⚙️ Burp2Postman
+
+A Burp Suite extension concept for exporting HTTP requests into Postman collections.
+
+`JAVA` `BURP SUITE` `API`
+
+</td>
+<td width="50%">
+
+### 📱 Android Security Research
+
+Android application security analysis, Frida instrumentation and SSL pinning research.
+
+`ANDROID` `FRIDA` `MOBILE SECURITY`
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GITHUB STATISTICS
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shaan-david&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=9B59FF&text_color=FFFFFF)
+<div align="center">
 
-### 🔥 Contribution Streak
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaan-david&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF"/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shaan-david&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4D9D&currStreakLabel=00E5FF)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaan-david&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=FFFFFF"/>
 
-### 💻 Most Used Languages
+<img width="95%" src="https://streak-stats.demolab.com?user=shaan-david&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C"/>
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shaan-david&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&langs_count=8)
+</div>
 
 ---
 
 ## 🎯 CURRENT FOCUS
 
-- Building advanced cybersecurity automation tools.
-- Improving web and API security testing techniques.
-- Exploring Android application security.
-- Developing AI-powered security testing solutions.
-- Learning new vulnerability discovery techniques.
+```text
+[+] Web Application Security
+[+] API Vulnerability Research
+[+] Bug Bounty Hunting
+[+] Automated Reconnaissance
+[+] AI-Powered Security Tools
+[+] Android Application Security
+```
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 📡 CONNECT WITH ME
 
-[![GitHub](https://img.shields.io/badge/GitHub-shaan--david-181717?style=for-the-badge&logo=github)](https://github.com/shaan-david)
+<div align="center">
+
+<a href="https://github.com/shaan-david">
+<img src="https://img.shields.io/badge/GitHub-Shaan%20Abraham-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C"/>
+</a>
+
+</div>
 
 ---
 
-## 💡 MY MOTTO
+<div align="center">
 
-### 🔐 THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.
+### `> ACCESS GRANTED`
 
-**CYBERSECURITY | RESEARCH | AUTOMATION | INNOVATION**
+**Explore. Discover. Exploit Responsibly. Secure.**
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:9B59FF&height=120&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:003B46&height=100&section=footer"/>
+
+</div>
