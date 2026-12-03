@@ -6,7 +6,6 @@
 
 ### Cybersecurity Researcher | Security Tool Developer
 
-
 \
 
 
@@ -14,11 +13,11 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 ABOUT ME
 
 I'm a cybersecurity enthusiast pursuing **M.Sc CyberSecurity at RACE REVA**.
 
-My interests include:
+My areas of interest:
 
 - Web Application Security
 - API Security Testing
@@ -32,7 +31,7 @@ I enjoy developing security tools that automate reconnaissance, vulnerability di
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
 \<table>
 \<tr>
@@ -40,15 +39,14 @@ I enjoy developing security tools that automate reconnaissance, vulnerability di
 
 \<h3>🔍 WAFRecon\</h3>
 
-**Advanced Subdomain Enumeration & WAF Detection Tool**
+**Advanced Subdomain Enumeration & WAF Detection**
 
-Automated cybersecurity reconnaissance for subdomain enumeration, DNS reconnaissance, live host discovery, open port scanning and Web Application Firewall detection.
+Automated reconnaissance tool featuring subdomain discovery, DNS enumeration, live host detection, port scanning and WAF identification.
 
-\<a href="[https://github.com/shaan-david/Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool](https://github.com/shaan-david/Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)">
-\</a>
+\<a href="[https://github.com/shaan-david/Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool](https://github.com/shaan-david/Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool)"> \<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)"/> \</a>
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 \<h3>📱 QR-Pentesting\</h3>
 
@@ -57,7 +55,7 @@ Automated cybersecurity reconnaissance for subdomain enumeration, DNS reconnaiss
 A project focused on QR-code-related penetration testing.
 
 \<a href="[https://github.com/shaan-david/QR-Pentesting](https://github.com/shaan-david/QR-Pentesting)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9B59FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9B59FF?style=for-the-badge\&logo=github\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-9B59FF?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE_PROJECT-9B59FF?style=for-the-badge\&logo=github)"/>
 \</a>
 
 \</td>
@@ -72,7 +70,7 @@ A project focused on QR-code-related penetration testing.
 A TypeScript-based web scanning project.
 
 \<a href="[https://github.com/shaan-david/web-scanning](https://github.com/shaan-david/web-scanning)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-FF4D9D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-FF4D9D?style=for-the-badge\&logo=github\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-FF4D9D?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE_PROJECT-FF4D9D?style=for-the-badge\&logo=github)"/>
 \</a>
 
 \</td>
@@ -80,7 +78,7 @@ A TypeScript-based web scanning project.
 
 \<h3>🛡️ Security Research\</h3>
 
-**Continuous Learning & Research**
+**Cybersecurity Research**
 
 Exploring web security, API vulnerabilities, network reconnaissance and application security.
 
@@ -90,15 +88,13 @@ Exploring web security, API vulnerabilities, network reconnaissance and applicat
 
 ---
 
-## ⚡ Technical Arsenal
+## ⚡ TECHNICAL ARSENAL
 
 \<div align="center">
 
-### Programming & Development
+\<img src="[https://skillicons.dev/icons?i=python,bash,js,ts,java,linux,docker,git&theme=dark](https://skillicons.dev/icons?i=python,bash,js,ts,java,linux,docker,git\&theme=dark)" />
 
-\<img src="[https://skillicons.dev/icons?i=python,bash,js,ts,java,linux,docker,git](https://skillicons.dev/icons?i=python,bash,js,ts,java,linux,docker,git)" />
-
-### Cybersecurity Tools
+\<br/>\<br/>
 
 
 
@@ -111,7 +107,7 @@ Exploring web security, API vulnerabilities, network reconnaissance and applicat
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GITHUB STATISTICS
 
 \<div align="center">
 
@@ -127,7 +123,7 @@ Exploring web security, API vulnerabilities, network reconnaissance and applicat
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GITHUB ACHIEVEMENTS
 
 \<div align="center">
 
@@ -137,7 +133,7 @@ Exploring web security, API vulnerabilities, network reconnaissance and applicat
 
 ---
 
-## 📈 Contribution Graph
+## 📈 CONTRIBUTION ACTIVITY
 
 \<div align="center">
 
@@ -151,8 +147,8 @@ Exploring web security, API vulnerabilities, network reconnaissance and applicat
 
 ### 🔐 THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.
 
-**Cybersecurity | Research | Automation | Innovation**
+**CYBERSECURITY | RESEARCH | AUTOMATION | INNOVATION**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:9B59FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,100:9B59FF\&height=100\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:9B59FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,100:9B59FF\&height=100\&section=footer)" width="100%"/>
 
 \</div>
