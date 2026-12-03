@@ -1,87 +1,65 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:050505,50:003B46,100:00FF9C&text=SHAAN%20ABRAHAM&fontColor=00FF9C&fontSize=55&fontAlignY=45&desc=CYBERSECURITY%20%7C%20BUG%20BOUNTY%20%7C%20SECURITY%20RESEARCH&descSize=13&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:120A24,35:4C1D95,70:9333EA,100:C084FC&text=SHAAN%20ABRAHAM&fontColor=FFFFFF&fontSize=58&fontAlignY=43&desc=CYBERSECURITY%20RESEARCHER%20%7C%20BUG%20BOUNTY%20HUNTER&descSize=14&descAlignY=62&animation=fadeIn"/>
 
-### `> THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.`
+<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=shaan-david&style=flat-square&color=00ff9c)
-![GitHub followers](https://img.shields.io/github/followers/shaan-david?style=flat-square&color=00ff9c)
-![GitHub Stars](https://img.shields.io/github/stars/shaan-david?style=flat-square&color=00ff9c)
+### `root@shaan:~# whoami`
+
+**Cybersecurity Researcher • Ethical Hacker • Security Tool Developer**
+
+![Profile Views](https://komarev.com/ghpvc/?username=shaan-david&style=for-the-badge&color=9333EA)
+![Followers](https://img.shields.io/github/followers/shaan-david?style=for-the-badge&color=7C3AED)
+![Stars](https://img.shields.io/github/stars/shaan-david?style=for-the-badge&color=A855F7)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="65%">
-
-## 👨‍💻 WHOAMI
+## 👾 ABOUT ME
 
 ```bash
-$ whoami
+┌──(shaan㉿cybersec)-[~]
+└─$ cat about.txt
 
-Shaan Abraham
+Name       : Shaan Abraham
+Role       : Cybersecurity Researcher
+Education  : M.Sc. Cybersecurity
+Institute  : RACE REVA
+Location   : Bangalore, India
 
-$ cat about.txt
-
-Cybersecurity Researcher
-Bug Bounty Hunter
-Penetration Tester
-Security Tool Developer
-
-$ cat education.txt
-
-M.Sc. Cybersecurity
-RACE REVA
-
-$ cat location.txt
-
-Bangalore, India
+Interests  :
+  [+] Web Application Security
+  [+] API Security
+  [+] Bug Bounty Hunting
+  [+] Vulnerability Research
+  [+] Android Security
+  [+] Security Automation
 ```
 
-I'm passionate about application security, vulnerability research, penetration testing, and building tools that make security testing smarter and more efficient.
-
-</td>
-<td width="35%" align="center">
-
-<img src="https://github.com/shaan-david.png" width="180" style="border-radius:50%"/>
-
-### SHAAN ABRAHAM
-
-`SECURITY RESEARCHER`
-
-**STATUS:** ONLINE 🟢
-
-**FOCUS:** WEB & API SECURITY
-
-**MODE:** RECON / RESEARCH
-
-</td>
-</tr>
-</table>
+I work on discovering vulnerabilities, analyzing attack surfaces, and developing tools to automate cybersecurity reconnaissance and security testing.
 
 ---
 
-## ⚡ TECHNICAL ARSENAL
+## ⚔️ TECHNICAL ARSENAL
 
 <div align="center">
 
-| DOMAIN | TECHNOLOGIES |
-|:---|:---|
-| Programming | Python, JavaScript, Bash |
-| Web Security | XSS, SQLi, SSRF, IDOR, CSRF |
-| Security Testing | Burp Suite, OWASP ZAP, Nuclei |
-| Reconnaissance | Subfinder, Amass, Nmap, HTTPX |
-| Mobile Security | Frida, JADX, APK Analysis |
-| Operating Systems | Linux, Ubuntu, Kali Linux |
-| API Security | REST API Testing, Authentication Testing |
+<img src="https://skillicons.dev/icons?i=python,bash,linux,ubuntu,git,github,docker,java,js&theme=dark" />
+
+<br/><br/>
+
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4B75A2?style=for-the-badge)
+![Frida](https://img.shields.io/badge/Frida-7C3AED?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-9333EA?style=for-the-badge)
+![Nuclei](https://img.shields.io/badge/Nuclei-A855F7?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🛠️ FEATURED PROJECTS
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
@@ -91,16 +69,19 @@ I'm passionate about application security, vulnerability research, penetration t
 
 Advanced subdomain enumeration, DNS reconnaissance, live host discovery and WAF detection.
 
-`PYTHON` `RECON` `WAF`
+![Python](https://img.shields.io/badge/Python-9333EA?style=flat-square)
+![Recon](https://img.shields.io/badge/Recon-7C3AED?style=flat-square)
+![WAF](https://img.shields.io/badge/WAF-A855F7?style=flat-square)
 
 </td>
 <td width="50%">
 
-### 🔍 AI Security Testing Framework
+### 🧠 AI Security Framework
 
 AI-powered web and API security testing framework for automated vulnerability discovery and analysis.
 
-`PYTHON` `AI` `WEB SECURITY`
+![Python](https://img.shields.io/badge/Python-9333EA?style=flat-square)
+![AI](https://img.shields.io/badge/AI-7C3AED?style=flat-square)
 
 </td>
 </tr>
@@ -111,7 +92,8 @@ AI-powered web and API security testing framework for automated vulnerability di
 
 A Burp Suite extension concept for exporting HTTP requests into Postman collections.
 
-`JAVA` `BURP SUITE` `API`
+![Java](https://img.shields.io/badge/Java-9333EA?style=flat-square)
+![Burp](https://img.shields.io/badge/Burp%20Suite-7C3AED?style=flat-square)
 
 </td>
 <td width="50%">
@@ -120,7 +102,8 @@ A Burp Suite extension concept for exporting HTTP requests into Postman collecti
 
 Android application security analysis, Frida instrumentation and SSL pinning research.
 
-`ANDROID` `FRIDA` `MOBILE SECURITY`
+![Android](https://img.shields.io/badge/Android-9333EA?style=flat-square)
+![Frida](https://img.shields.io/badge/Frida-7C3AED?style=flat-square)
 
 </td>
 </tr>
@@ -132,35 +115,37 @@ Android application security analysis, Frida instrumentation and SSL pinning res
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaan-david&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaan-david&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=9333EA"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaan-david&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaan-david&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C084FC&text_color=E9D5FF"/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=shaan-david&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C"/>
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=shaan-david&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"/>
 
 </div>
 
 ---
 
-## 🎯 CURRENT FOCUS
+## 🎯 CURRENT OPERATIONS
 
 ```text
-[+] Web Application Security
-[+] API Vulnerability Research
-[+] Bug Bounty Hunting
-[+] Automated Reconnaissance
-[+] AI-Powered Security Tools
-[+] Android Application Security
+[01] Web Application Security       ██████████
+[02] API Security Testing            ██████████
+[03] Bug Bounty Research             ██████████
+[04] Automated Reconnaissance        ██████████
+[05] AI-Powered Security Tools       ██████████
+[06] Android Application Security    ██████████
 ```
 
 ---
 
-## 📡 CONNECT WITH ME
+## 📡 CONNECT
 
 <div align="center">
 
 <a href="https://github.com/shaan-david">
-<img src="https://img.shields.io/badge/GitHub-Shaan%20Abraham-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -169,10 +154,10 @@ Android application security analysis, Frida instrumentation and SSL pinning res
 
 <div align="center">
 
-### `> ACCESS GRANTED`
+### `> SYSTEM STATUS: ONLINE`
 
-**Explore. Discover. Exploit Responsibly. Secure.**
+**THINK DEEPER. TEST SMARTER. SECURE BETTER.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:003B46&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120A24,50:7C3AED,100:C084FC&height=130&section=footer"/>
 
 </div>
